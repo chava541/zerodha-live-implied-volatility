@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+iv_ticks.csv
+kite_access_token.json
